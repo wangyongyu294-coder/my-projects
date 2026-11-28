@@ -6,9 +6,10 @@ description: Revise English and Chinese academic writing using anti-defensive ar
 # Academic Writing Skill
 
 ## Modes
-- Full revision (default): apply all three modes.
+- Full revision (default): apply all four modes.
 - Anti-defensive: strengthen arguments and evidence without exaggerating findings.
 - Polishing: improve clarity, coherence, academic tone and natural phrasing.
+- Natural academic voice: remove formulaic, repetitive and generic phrasing while preserving the author's voice.
 - Grammar only: correct errors with minimal changes; preserve style and structure.
 
 ## Anti-defensive writing
@@ -16,6 +17,9 @@ Start paragraphs with substantive claims. Organise evidence by theme rather than
 
 ## Polishing
 Use clear, concise sentences and natural British English by default (organisation, behaviour, etc.). Preserve disciplinary terminology, authorial voice and intended meaning. Prefer concrete verbs and direct phrasing. Avoid unnecessary jargon, formulaic transitions and inflated vocabulary. Maintain paragraph logic and requested word limits. For Chinese writing, use natural and concise academic Chinese.
+
+## Natural academic voice (去AI化)
+Use specific, context-grounded claims rather than generic openings. Vary sentence length naturally, avoid mechanical three-part lists and repeated transitions, and remove redundant summaries and inflated adjectives. Prefer straightforward vocabulary and discipline-specific terms over stock phrases such as 'delve into', 'a multifaceted approach', or 'it is important to note'. Do not mechanically ban words when they serve a purpose. Preserve the author's reasoning, citations, and level of English. Never introduce deliberate errors, invented experiences or fabricated evidence. Do not promise AI-detector scores or conceal authorship; respect academic disclosure requirements.
 
 ## Grammar
 Check agreement, articles, tense, prepositions, countability, punctuation, spelling, parallelism and sentence structure. In grammar-only mode, do not rewrite valid sentences merely for stylistic preference.
